@@ -1,5 +1,32 @@
 # Mathematics of Synaptic Channel Maintenance
 
+[![Verification](https://github.com/demansou/mathematics-of-synaptic-channel-maintenance/actions/workflows/verify.yml/badge.svg?branch=main)](https://github.com/demansou/mathematics-of-synaptic-channel-maintenance/actions/workflows/verify.yml) · [Workflow](.github/workflows/verify.yml) · [Research guide](#research-guide)
+
+**Does a lower normalized channel signal establish a loss of local channels?**
+
+I’m Daniel, a software engineer seeking independent validation of my analysis. I use AI assistance to turn published claims into explicit assumptions, executable tests and Lean proofs. I welcome checks of the assumptions and counterexamples from people familiar with the experiments.
+
+## Reproduce the checks
+
+Use Python 3.12, Git, Make and Elan with the [pinned Lean version](lean/lean-toolchain). Install dependencies in a virtual environment with `python -m pip install -r requirements-dev.txt`. Follow the [Lean cache instructions](lean/README.md) for setup. Set `SERT_XML` to the absolute path of the [pinned XML](docs/figures.md) to include the source comparison. Otherwise that test skips.
+
+```sh
+make verify
+```
+
+A zero exit code means the enabled tests and proof checks passed. A failure means a check needs investigation. Skipped checks and missing observations remain unverified. CI does not rerun NoFake or establish a biological mechanism.
+
+## Acceptance criteria
+
+| Stage | What to check | Evidence |
+| --- | --- | --- |
+| Specification | Preserve the sampling units in [Sert et al.](https://doi.org/10.1113/JP285894) for Figures 2 and 6. | [Caption regression](tests/test_audit_figures.py) · [Source digest](data/figure-caption-audit.json) |
+| Formal verification | Check the assumptions for local loss and the normalization counterexample. | [Model](docs/math.md) · [Nine Lean results](lean/Audit.lean) |
+| Validation | Check coordinate sensitivity and synthetic sampling behavior separately. | [Raster tests](tests/test_figure6_raster.py) · [Simulation tests](synthetic/test_sampling.py) |
+| Unverified | Raw points and ANOVA inputs remain unknown. | [NoFake audit](docs/figures.md) could not recover individual markers. |
+
+## Research guide
+
 **Independent AI-assisted research · Lean 4 · NoFake-style figure review · exploratory biology**
 
 Can a decline in junctional sodium-channel fluorescence be interpreted as a loss of the actual protein pool? Can preserved function exclude a decline in reserve? What can repeated NMJ measurements tell us about individual animals?
