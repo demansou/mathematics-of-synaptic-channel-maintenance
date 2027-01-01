@@ -6,3 +6,6 @@ check:
 	python -m unittest discover -s tests -v
 proofs:
 	cd lean && lake build && lake env lean Audit.lean
+
+.PHONY: verify
+verify: check proofs
