@@ -1,0 +1,80 @@
+{
+  "data_class": "SYNTHETIC ONLY; not measurements from Sert et al.",
+  "model": "Y_gij = effect_g + animal_random_intercept_i + within_animal_error_ij",
+  "seed": 20261231,
+  "alpha": 0.05,
+  "rows": [
+    {
+      "n_animals_per_group": 3,
+      "n_measurements_per_animal": 20,
+      "icc": 0,
+      "synthetic_runs": 5000,
+      "true_group_effect": 0.0,
+      "design_effect": 1,
+      "naive_welch_reject": 0.0432,
+      "mouse_mean_welch_reject": 0.034,
+      "exact_animal_permutation_reject": 0.0,
+      "min_permutation_p": 0.1
+    },
+    {
+      "n_animals_per_group": 3,
+      "n_measurements_per_animal": 20,
+      "icc": 0.05,
+      "synthetic_runs": 5000,
+      "true_group_effect": 0.0,
+      "design_effect": 1.9500000000000002,
+      "naive_welch_reject": 0.1624,
+      "mouse_mean_welch_reject": 0.036,
+      "exact_animal_permutation_reject": 0.0,
+      "min_permutation_p": 0.1
+    },
+    {
+      "n_animals_per_group": 3,
+      "n_measurements_per_animal": 20,
+      "icc": 0.1,
+      "synthetic_runs": 5000,
+      "true_group_effect": 0.0,
+      "design_effect": 2.9000000000000004,
+      "naive_welch_reject": 0.2598,
+      "mouse_mean_welch_reject": 0.036,
+      "exact_animal_permutation_reject": 0.0,
+      "min_permutation_p": 0.1
+    },
+    {
+      "n_animals_per_group": 3,
+      "n_measurements_per_animal": 20,
+      "icc": 0.25,
+      "synthetic_runs": 5000,
+      "true_group_effect": 0.0,
+      "design_effect": 5.75,
+      "naive_welch_reject": 0.4342,
+      "mouse_mean_welch_reject": 0.034,
+      "exact_animal_permutation_reject": 0.0,
+      "min_permutation_p": 0.1
+    },
+    {
+      "n_animals_per_group": 3,
+      "n_measurements_per_animal": 20,
+      "icc": 0.5,
+      "synthetic_runs": 5000,
+      "true_group_effect": 0.0,
+      "design_effect": 10.5,
+      "naive_welch_reject": 0.583,
+      "mouse_mean_welch_reject": 0.0324,
+      "exact_animal_permutation_reject": 0.0,
+      "min_permutation_p": 0.1
+    },
+    {
+      "n_animals_per_group": 3,
+      "n_measurements_per_animal": 20,
+      "icc": 0.75,
+      "synthetic_runs": 5000,
+      "true_group_effect": 0.0,
+      "design_effect": 15.25,
+      "naive_welch_reject": 0.6714,
+      "mouse_mean_welch_reject": 0.037,
+      "exact_animal_permutation_reject": 0.0,
+      "min_permutation_p": 0.1
+    }
+  ]
+}

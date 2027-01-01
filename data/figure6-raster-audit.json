@@ -1,0 +1,146 @@
+{
+  "source": "https://digitalcommons.library.tmc.edu/baylor_docs/7276/",
+  "source_pdf_sha256": "b99fdc08557abca1f3e3ad091065149b31e3980bae55a047a92cac9610696df7",
+  "pdf_page": 28,
+  "printed_page": 27,
+  "inventory": {
+    "pages": 30,
+    "pages_with_text": 30,
+    "images_total": 12,
+    "images_small": 3,
+    "images_page_scan": 0,
+    "images_figure": 9,
+    "pages_with_figure_images": 9
+  },
+  "page_vector_families": 0,
+  "pixel_sensitivity": 3.0,
+  "panels": {
+    "6C_Nav1.4": {
+      "y0": 380.8,
+      "y1": 252.5,
+      "box": [
+        770,
+        208,
+        949,
+        414
+      ],
+      "tops": [
+        315,
+        331,
+        303.5,
+        313.5,
+        293,
+        335
+      ],
+      "manual_bar_estimates": [
+        {
+          "age_months": 1,
+          "control": 0.51286,
+          "cko": 0.388153,
+          "control_coordinate_bounds": [
+            0.466095,
+            0.559626
+          ],
+          "cko_coordinate_bounds": [
+            0.341387,
+            0.434918
+          ],
+          "cko_minus_control": -0.124708
+        },
+        {
+          "age_months": 2,
+          "control": 0.602494,
+          "cko": 0.524552,
+          "control_coordinate_bounds": [
+            0.555729,
+            0.64926
+          ],
+          "cko_coordinate_bounds": [
+            0.477786,
+            0.571317
+          ],
+          "cko_minus_control": -0.077942
+        },
+        {
+          "age_months": 6,
+          "control": 0.684334,
+          "cko": 0.356976,
+          "control_coordinate_bounds": [
+            0.637568,
+            0.731099
+          ],
+          "cko_coordinate_bounds": [
+            0.31021,
+            0.403741
+          ],
+          "cko_minus_control": -0.327358
+        }
+      ],
+      "nofake_candidate_sequences": 0
+    },
+    "6F_AnkG": {
+      "y0": 833.5,
+      "y1": 697,
+      "box": [
+        770,
+        653,
+        951,
+        866
+      ],
+      "tops": [
+        792,
+        797,
+        766.5,
+        762,
+        750.5,
+        796
+      ],
+      "manual_bar_estimates": [
+        {
+          "age_months": 1,
+          "control": 0.304029,
+          "cko": 0.267399,
+          "control_coordinate_bounds": [
+            0.260073,
+            0.347985
+          ],
+          "cko_coordinate_bounds": [
+            0.223443,
+            0.311355
+          ],
+          "cko_minus_control": -0.03663
+        },
+        {
+          "age_months": 2,
+          "control": 0.490842,
+          "cko": 0.52381,
+          "control_coordinate_bounds": [
+            0.446886,
+            0.534799
+          ],
+          "cko_coordinate_bounds": [
+            0.479853,
+            0.567766
+          ],
+          "cko_minus_control": 0.032967
+        },
+        {
+          "age_months": 6,
+          "control": 0.608059,
+          "cko": 0.274725,
+          "control_coordinate_bounds": [
+            0.564103,
+            0.652015
+          ],
+          "cko_coordinate_bounds": [
+            0.230769,
+            0.318681
+          ],
+          "cko_minus_control": -0.333333
+        }
+      ],
+      "nofake_candidate_sequences": 0
+    }
+  },
+  "status": "approximate visually calibrated bar heights; no independent raw data or p-value recomputation"
+}

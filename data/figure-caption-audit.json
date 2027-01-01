@@ -1,0 +1,122 @@
+{
+  "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10942750.319/PMC10942750.319.xml",
+  "source_sha256": "3aabb20d26a43c406a2972066e77d43e4fe19a361729fd8515e185e9c21c3b0c",
+  "doi": "10.1113/JP285894",
+  "status": "caption_metadata_verified; plotted data and ANOVA not reconstructed",
+  "design_rows": [
+    {
+      "figure": "F2",
+      "panels": "G,H",
+      "animal_count_as_reported": 3,
+      "nested_nmjs_per_mouse": [
+        15,
+        20
+      ],
+      "conditional_total_nmjs": [
+        45,
+        60
+      ],
+      "note": "Count arithmetic conditional on 3 mice in the relevant comparison cell; not verified plotted point count."
+    },
+    {
+      "figure": "F2",
+      "panels": "I",
+      "animal_count_as_reported": 3,
+      "nested_nmjs_per_mouse": [
+        20,
+        20
+      ],
+      "conditional_total_nmjs": [
+        60,
+        60
+      ],
+      "note": "Count arithmetic conditional on 3 mice in the relevant comparison cell; not verified plotted point count."
+    },
+    {
+      "figure": "F4",
+      "panels": "H",
+      "animal_count_as_reported": 3,
+      "nested_nmjs_per_mouse": [
+        15,
+        20
+      ],
+      "conditional_total_nmjs": [
+        45,
+        60
+      ],
+      "note": "Count arithmetic conditional on 3 mice in the relevant comparison cell; not verified plotted point count."
+    },
+    {
+      "figure": "F4",
+      "panels": "I-K",
+      "animal_count_as_reported": 3,
+      "nested_nmjs_per_mouse": [
+        10,
+        15
+      ],
+      "conditional_total_nmjs": [
+        30,
+        45
+      ],
+      "note": "Count arithmetic conditional on 3 mice in the relevant comparison cell; not verified plotted point count."
+    },
+    {
+      "figure": "F5",
+      "panels": "I-K",
+      "animal_count_as_reported": 3,
+      "nested_nmjs_per_mouse": [
+        10,
+        20
+      ],
+      "conditional_total_nmjs": [
+        30,
+        60
+      ],
+      "note": "Count arithmetic conditional on 3 mice in the relevant comparison cell; not verified plotted point count."
+    }
+  ],
+  "central_panels": [
+    {
+      "figure": "F6",
+      "panels": "C,F",
+      "animals_as_reported": "2-4 mice/age",
+      "nested_n_per_mouse": null,
+      "normalization": "Nav1.4 or AnkG / alpha-BTX mean intensity",
+      "error_bars": "SD"
+    },
+    {
+      "figure": "F7",
+      "panels": "G,H,I",
+      "animals_as_reported": "3 mice/age",
+      "nested_n_per_mouse": null,
+      "error_bars": "SD"
+    }
+  ],
+  "fatigue": [
+    {
+      "figure": "F2",
+      "panel": "L",
+      "reported_interaction_p": 0.9547,
+      "status": "transcribed, not recomputed"
+    },
+    {
+      "figure": "F4",
+      "panel": "N",
+      "reported_interaction_p": 0.999,
+      "status": "transcribed, not recomputed"
+    },
+    {
+      "figure": "F5",
+      "panel": "N",
+      "reported_interaction_p": 0.9998,
+      "status": "transcribed, not recomputed"
+    },
+    {
+      "figure": "F7",
+      "panel": "L",
+      "reported_interaction_p": 0.9998,
+      "status": "transcribed, not recomputed"
+    }
+  ],
+  "caption_flag": "F5 caption's final red genotype label is beta2 cKO although title/text describe beta1 cKO. Query authors only if pursuing original analysis; not misconduct evidence."
+}

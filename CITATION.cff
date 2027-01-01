@@ -1,0 +1,30 @@
+cff-version: 1.2.0
+message: "Cite the primary research article for experimental claims. This repository is an independent exploratory mathematical extension, not a peer-reviewed paper."
+title: "Mathematics of Synaptic Channel Maintenance"
+type: software
+version: 0.1.0
+authors:
+  - name: "Independent AI-assisted research project"
+references:
+  - type: article
+    title: "Postsynaptic β1 spectrin maintains Na+ channels at the neuromuscular junction"
+    doi: "10.1113/JP285894"
+    authors:
+      - family-names: Sert
+        given-names: Ozlem
+      - family-names: Ding
+        given-names: Xiaoyun
+      - family-names: Zhang
+        given-names: Chuansheng
+      - family-names: Mi
+        given-names: Ruifa
+      - family-names: Hoke
+        given-names: Ahmet
+      - family-names: Rasband
+        given-names: Matthew N.
+    year: 2024
+    journal: "The Journal of Physiology"
+    volume: 602
+    issue: 6
+    start: 1127
+    end: 1145
